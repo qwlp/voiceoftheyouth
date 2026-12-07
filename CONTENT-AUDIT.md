@@ -2,19 +2,19 @@
 
 The original saved homepage and live Google Sites pages were used to rebuild this static website. All navigation to the old Google Sites pages now leads to local HTML pages.
 
-| Original Google Sites path | Local page |
-| --- | --- |
-| home | index.html |
-| about-us | about.html |
-| about-us/our-team | team.html |
-| about-us/history | history.html |
-| get-involved | get-involved.html |
-| get-involved/voty-tutoring-program | tutoring.html |
-| get-involved/upcoming-programs | upcoming-programs.html |
-| get-involved/become-a-volunteer | volunteer.html |
-| get-involved/become-a-sponsor | sponsor.html |
-| get-involved/voty-official-partner | partner.html |
-| get-involved/voty-merchandise | merchandise.html |
+| Original Google Sites path         | Local page             |
+| ---------------------------------- | ---------------------- |
+| home                               | index.html             |
+| about-us                           | about.html             |
+| about-us/our-team                  | team.html              |
+| about-us/history                   | history.html           |
+| get-involved                       | get-involved.html      |
+| get-involved/voty-tutoring-program | tutoring.html          |
+| get-involved/upcoming-programs     | upcoming-programs.html |
+| get-involved/become-a-volunteer    | volunteer.html         |
+| get-involved/become-a-sponsor      | sponsor.html           |
+| get-involved/voty-official-partner | partner.html           |
+| get-involved/voty-merchandise      | merchandise.html       |
 
 Source base URL: https://sites.google.com/view/voice-of-the-youth/
 
